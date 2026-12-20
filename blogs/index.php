@@ -23,7 +23,7 @@ require $_SERVER['DOCUMENT_ROOT'] . '/partials/header.php';
     <div class="card" style="max-width: 620px;" data-reveal>
       <h3>New articles coming soon</h3>
       <div class="rule"></div>
-      <p>We're working on our first set of posts covering local SEO, website performance, and practical growth tips for small businesses. Check back soon &mdash; or <a href="/contact_us/" style="color: var(--orange);">get in touch</a> if you have a question you'd like us to cover.</p>
+      <p>We're working on our first set of posts covering local SEO, website performance, and practical growth tips for small businesses. Check back soon &mdash; or <a href="/contact_us/" style="color: var(--blue);">get in touch</a> if you have a question you'd like us to cover.</p>
     </div>
   </div>
 </section>

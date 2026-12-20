@@ -7,8 +7,8 @@
   --bg-alt: #11151d;
   --navy: #151b28;
   --navy-2: #1a2133;
-  --orange: #e8641a;
-  --orange-light: #f47c2e;
+  --blue: #2563eb;
+  --blue-light: #4f8ef7;
   --accent-pink: #ff3d68;
   --white: #ffffff;
   --text: #e9edf2;
@@ -80,7 +80,7 @@ section {
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  color: var(--orange);
+  color: var(--blue);
   font-family: var(--font-heading);
   font-weight: 700;
   font-size: 14px;
@@ -96,7 +96,7 @@ section {
 .eyebrow .line {
   width: 40px;
   height: 2px;
-  background: var(--orange);
+  background: var(--blue);
 }
 
 /* Buttons ------------------------------------------------------------- */
@@ -123,14 +123,14 @@ section {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--orange-light), var(--orange));
+  background: linear-gradient(135deg, var(--blue-light), var(--blue));
   color: var(--white);
-  box-shadow: 0 10px 30px -10px rgba(232, 100, 26, 0.6);
+  box-shadow: 0 10px 30px -10px rgba(37, 99, 235, 0.6);
 }
 
 .btn-primary:hover {
   transform: translateY(-3px) scale(1.015);
-  box-shadow: 0 18px 40px -12px rgba(232, 100, 26, 0.8);
+  box-shadow: 0 18px 40px -12px rgba(37, 99, 235, 0.8);
 }
 
 .btn-outline {
@@ -140,14 +140,19 @@ section {
 }
 
 .btn-outline:hover {
-  border-color: var(--orange);
-  color: var(--orange);
+  border-color: var(--blue);
+  color: var(--blue);
   transform: translateY(-3px) scale(1.015);
-  box-shadow: 0 14px 34px -14px rgba(232, 100, 26, 0.35);
+  box-shadow: 0 14px 34px -14px rgba(37, 99, 235, 0.35);
 }
 
 .btn-block {
   width: 100%;
+}
+
+.btn-sm {
+  padding: 10px 22px;
+  font-size: 12px;
 }
 
 /* Header ---------------------------------------------------------------- */
@@ -190,11 +195,11 @@ section {
 
 .main-nav a:hover,
 .main-nav a[aria-current="page"] {
-  color: var(--orange);
+  color: var(--blue);
 }
 
 .main-nav a[aria-current="page"] {
-  border-bottom-color: var(--orange);
+  border-bottom-color: var(--blue);
 }
 
 .header-actions {
@@ -226,15 +231,22 @@ section {
   padding: 140px 0 110px;
   overflow: hidden;
   background:
-    radial-gradient(700px 500px at 85% 10%, rgba(232, 100, 26, 0.18), transparent 60%),
+    radial-gradient(700px 500px at 85% 10%, rgba(37, 99, 235, 0.18), transparent 60%),
     radial-gradient(900px 700px at 100% 60%, rgba(90, 40, 120, 0.28), transparent 60%),
     var(--bg);
 }
 
-.hero .container {
+.hero .container.hero-grid {
   position: relative;
   z-index: 1;
-  max-width: 760px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.hero-text {
+  max-width: 620px;
 }
 
 .hero .eyebrow-bar {
@@ -253,6 +265,26 @@ section {
   font-size: 18px;
   max-width: 560px;
   margin-bottom: 36px;
+}
+
+/* Hero blob visual ---------------------------------------------------------
+   Three.js canvas, see assets/js/hero-blob.js. The wrapper reserves a square
+   aspect ratio so layout doesn't shift while the WebGL context spins up, and
+   clips nothing so the blob can bleed slightly past its box like the brief. */
+.hero-visual {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  max-height: 560px;
+  justify-self: center;
+}
+
+.hero-blob-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
 }
 
 /* Services ---------------------------------------------------------------*/
@@ -278,7 +310,7 @@ section {
 
 .service-card:hover,
 .service-card.featured {
-  background: linear-gradient(160deg, var(--orange-light), var(--orange));
+  background: linear-gradient(160deg, var(--blue-light), var(--blue));
 }
 
 .service-card.featured p,
@@ -289,7 +321,7 @@ section {
 .service-card .rule {
   width: 40px;
   height: 3px;
-  background: var(--orange);
+  background: var(--blue);
   margin: 18px 0 20px;
 }
 
@@ -338,7 +370,7 @@ section {
 }
 
 .step .kicker {
-  color: var(--orange);
+  color: var(--blue);
   font-family: var(--font-heading);
   font-weight: 600;
   font-size: 13px;
@@ -418,7 +450,7 @@ section {
 }
 
 .about-quote {
-  border-left: 3px solid var(--orange);
+  border-left: 3px solid var(--blue);
   padding-left: 24px;
 }
 
@@ -478,7 +510,7 @@ section {
 .page-hero {
   padding: 120px 0 72px;
   background:
-    radial-gradient(700px 500px at 90% 0%, rgba(232, 100, 26, 0.16), transparent 60%),
+    radial-gradient(700px 500px at 90% 0%, rgba(37, 99, 235, 0.16), transparent 60%),
     var(--bg);
   border-bottom: 1px solid var(--border);
 }
@@ -509,7 +541,7 @@ section {
 }
 
 .breadcrumbs a:hover {
-  color: var(--orange);
+  color: var(--blue);
 }
 
 /* Generic content blocks ------------------------------------------------ */
@@ -535,7 +567,7 @@ section {
 .card .rule {
   width: 36px;
   height: 3px;
-  background: var(--orange);
+  background: var(--blue);
   margin: 14px 0 18px;
 }
 
@@ -595,8 +627,8 @@ section {
   width: 26px;
   height: 26px;
   border-radius: 50%;
-  background: rgba(232, 100, 26, 0.15);
-  color: var(--orange);
+  background: rgba(37, 99, 235, 0.15);
+  color: var(--blue);
   font-size: 12px;
   font-weight: 700;
   display: flex;
@@ -624,7 +656,7 @@ section {
   font-family: var(--font-heading);
   font-weight: 800;
   font-size: clamp(26px, 4vw, 40px);
-  color: var(--orange);
+  color: var(--blue);
   margin-bottom: 8px;
   line-height: 1.1;
 }
@@ -655,7 +687,7 @@ section {
 }
 
 .btn-gradient-pink {
-  background: linear-gradient(135deg, var(--orange-light), var(--accent-pink));
+  background: linear-gradient(135deg, var(--blue-light), var(--accent-pink));
   color: var(--white);
   box-shadow: 0 10px 30px -10px rgba(255, 61, 104, 0.55);
 }
@@ -675,8 +707,8 @@ section {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(232, 100, 26, 0.12);
-  color: var(--orange);
+  background: rgba(37, 99, 235, 0.12);
+  color: var(--blue);
 }
 
 .icon-circle svg {
@@ -706,7 +738,7 @@ section {
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(700px 500px at 95% 10%, rgba(232, 100, 26, 0.16), transparent 60%),
+    radial-gradient(700px 500px at 95% 10%, rgba(37, 99, 235, 0.16), transparent 60%),
     radial-gradient(600px 500px at 100% 70%, rgba(255, 61, 104, 0.12), transparent 60%),
     var(--bg);
   border-bottom: 1px solid var(--border);
@@ -780,7 +812,7 @@ section {
 }
 
 .device-screen .mini-cta {
-  background: var(--orange);
+  background: var(--blue);
   color: var(--white);
   font-size: 8px;
   padding: 4px 9px;
@@ -804,7 +836,7 @@ section {
 
 .device-screen .mini-btn {
   display: inline-block;
-  background: var(--orange);
+  background: var(--blue);
   color: var(--white);
   font-size: 9px;
   padding: 7px 16px;
@@ -819,7 +851,7 @@ section {
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--orange-light), var(--accent-pink));
+  background: linear-gradient(135deg, var(--blue-light), var(--accent-pink));
   display: flex;
   align-items: center;
   justify-content: center;
@@ -929,7 +961,7 @@ section {
   width: 22px;
   height: 22px;
   border-radius: 50%;
-  background: var(--orange);
+  background: var(--blue);
   color: var(--white);
   font-size: 11px;
   font-weight: 800;
@@ -952,7 +984,7 @@ section {
 
 .work-arrow {
   flex: none;
-  color: var(--orange);
+  color: var(--blue);
   opacity: 0.5;
   margin-top: 28px;
 }
@@ -992,7 +1024,7 @@ section {
   top: -14px;
   left: 50%;
   transform: translateX(-50%);
-  background: linear-gradient(120deg, var(--orange-light), var(--accent-pink));
+  background: linear-gradient(120deg, var(--blue-light), var(--accent-pink));
   color: var(--white);
   font-size: 11px;
   font-weight: 700;
@@ -1004,7 +1036,7 @@ section {
 }
 
 .price-card .plan-name {
-  color: var(--orange);
+  color: var(--blue);
   font-family: var(--font-heading);
   font-weight: 700;
   font-size: 13px;
@@ -1099,7 +1131,7 @@ section {
 }
 
 .addon-item .addon-price {
-  color: var(--orange);
+  color: var(--blue);
   font-family: var(--font-heading);
   font-weight: 700;
   font-size: 16px;
@@ -1214,8 +1246,8 @@ section {
   width: 26px;
   height: 26px;
   border-radius: 50%;
-  background: rgba(232, 100, 26, 0.15);
-  color: var(--orange);
+  background: rgba(37, 99, 235, 0.15);
+  color: var(--blue);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1264,6 +1296,89 @@ section {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
+}
+
+/* Contact form ------------------------------------------------------------
+   Client-side only: submitting builds a mailto: link from the fields below
+   and hands off to the visitor's own email app (see assets/js/contact-form.js).
+   No server-side processing, so this works on any plain PHP host. */
+.contact-form-card {
+  background: var(--navy);
+  border-radius: var(--radius);
+  padding: 40px;
+}
+
+.contact-form-card h2 {
+  font-size: 22px;
+  margin-bottom: 24px;
+}
+
+.form-row {
+  margin-bottom: 20px;
+}
+
+.form-row label {
+  display: block;
+  color: var(--text-muted);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+
+.form-row label span {
+  text-transform: none;
+  letter-spacing: normal;
+  font-size: 12px;
+  color: var(--text-muted);
+  opacity: 0.8;
+}
+
+.form-row input,
+.form-row textarea {
+  width: 100%;
+  background: var(--navy-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 15px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-row textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-row input:focus,
+.form-row textarea:focus {
+  outline: none;
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}
+
+.form-row input:invalid:not(:placeholder-shown),
+.form-row textarea:invalid:not(:placeholder-shown) {
+  border-color: var(--accent-pink);
+}
+
+.form-note {
+  margin: 16px 0 0;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.form-status {
+  margin: 16px 0 0;
+  font-size: 14px;
+  color: var(--blue-light);
+  display: none;
+}
+
+.form-status.is-visible {
   display: block;
 }
 
@@ -1359,9 +1474,108 @@ section {
   border-top: 1px solid var(--border);
   padding: 24px 0;
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
+  gap: 8px 24px;
   font-size: 13px;
   color: var(--text-muted);
+}
+
+.footer-bottom a {
+  color: var(--text-muted);
+  text-decoration: underline;
+}
+
+.footer-bottom a:hover {
+  color: var(--blue-light);
+}
+
+/* Legal pages (Privacy Policy, etc.) ------------------------------------- */
+
+.legal-content {
+  max-width: 760px;
+}
+
+.legal-content .effective-date {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+
+.legal-content h2 {
+  color: var(--white);
+  font-size: 22px;
+  margin-top: 44px;
+}
+
+.legal-content h2:first-of-type {
+  margin-top: 0;
+}
+
+.legal-content h3 {
+  color: var(--white);
+  font-size: 17px;
+  margin-top: 28px;
+}
+
+.legal-content ul {
+  list-style: disc;
+  padding-left: 22px;
+  margin: 0 0 16px;
+}
+
+.legal-content li {
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.legal-content a {
+  color: var(--blue-light);
+  text-decoration: underline;
+}
+
+/* Cookie consent banner -------------------------------------------------- */
+
+.cookie-banner {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;
+  background: var(--navy);
+  border-top: 1px solid var(--border);
+  box-shadow: 0 -20px 50px -20px rgba(0, 0, 0, 0.5);
+  transform: translateY(100%);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s ease;
+}
+
+.cookie-banner.is-visible {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.cookie-banner-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  padding: 20px 24px;
+}
+
+.cookie-banner-inner p {
+  margin: 0;
+  max-width: 640px;
+  font-size: 14px;
+}
+
+.cookie-banner-actions {
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
 }
 
 /* Responsive ------------------------------------------------------------ */
@@ -1442,6 +1656,19 @@ section {
     padding-top: 120px;
   }
 
+  .hero .container.hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-text {
+    max-width: none;
+  }
+
+  .hero-visual {
+    max-height: 360px;
+    order: -1;
+  }
+
   .icon-grid,
   .pricing-grid,
   .why-row,
@@ -1497,5 +1724,18 @@ section {
   .faq-grid,
   .addons-list {
     grid-template-columns: 1fr;
+  }
+
+  .cookie-banner-inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cookie-banner-actions {
+    width: 100%;
+  }
+
+  .cookie-banner-actions .btn {
+    flex: 1;
   }
 }

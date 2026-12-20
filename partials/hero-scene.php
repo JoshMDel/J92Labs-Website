@@ -25,7 +25,7 @@ $scene_class = $scene_variant === 'full' ? 'hero-scene' : 'hero-scene hero-scene
   <div class="scene-floor" data-depth="0.18"></div>
   <div class="scene-grid" data-depth="0.28"></div>
   <canvas class="scene-particles"></canvas>
-  <div class="scene-glow scene-glow--orange" data-depth="0.5"></div>
+  <div class="scene-glow scene-glow--blue" data-depth="0.5"></div>
   <div class="scene-glow scene-glow--purple" data-depth="0.36"></div>
 </div>
 <?php $scene_variant = null; ?>

@@ -1,6 +1,7 @@
 <?php
 $page_title = 'Contact Us';
 $meta_description = 'Get in touch with J92 Labs for website development and SEO services in Oudtshoorn and the Eden Karoo region.';
+$include_contact_form = true;
 require $_SERVER['DOCUMENT_ROOT'] . '/partials/header.php';
 ?>
 
@@ -17,9 +18,28 @@ require $_SERVER['DOCUMENT_ROOT'] . '/partials/header.php';
 <section>
   <div class="container">
     <div class="contact-grid" data-reveal-group>
-      <div class="contact-image" data-reveal>
-        <img src="/assets/images/hero-quote.jpg" alt="J92 Labs — website development and SEO" loading="lazy">
-      </div>
+      <form class="contact-form-card" data-reveal id="contact-form" novalidate>
+        <h2>Send Us a Message</h2>
+        <div class="form-row">
+          <label for="cf-name">Full Name</label>
+          <input type="text" id="cf-name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-row">
+          <label for="cf-email">Email Address</label>
+          <input type="email" id="cf-email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-row">
+          <label for="cf-phone">Phone Number <span>(optional)</span></label>
+          <input type="tel" id="cf-phone" name="phone" placeholder="+27 00 000 0000">
+        </div>
+        <div class="form-row">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" placeholder="Tell us a bit about your business and what you need." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+        <p class="form-note">Sending opens your email app with this message ready to go to info@j92labs.co.za.</p>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
 
       <div class="contact-info-card" data-reveal>
         <div class="item">

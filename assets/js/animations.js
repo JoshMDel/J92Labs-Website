@@ -352,7 +352,7 @@
         var p = particles[i];
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = "rgba(232, 100, 26, " + p.a + ")";
+        ctx.fillStyle = "rgba(37, 99, 235, " + p.a + ")";
         ctx.fill();
       }
     }

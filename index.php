@@ -1,16 +1,22 @@
 <?php
 $page_title = 'SEO & Website Development Oudtshoorn';
 $meta_description = 'J92 Labs builds fast, reliable websites for businesses in Oudtshoorn and provides SEO services that help improve visibility, traffic, and leads across the Eden Karoo region.';
+$include_hero_blob = true;
 require $_SERVER['DOCUMENT_ROOT'] . '/partials/header.php';
 ?>
 
 <section class="hero">
   <?php $scene_variant = 'full'; require $_SERVER['DOCUMENT_ROOT'] . '/partials/hero-scene.php'; ?>
-  <div class="container">
-    <div class="eyebrow-bar" data-reveal></div>
-    <h1 data-reveal>SEO &amp; Website Development in Oudtshoorn That Drives Real Growth</h1>
-    <p class="lead" data-reveal>J92 Labs builds fast, reliable websites for businesses in Oudtshoorn and provides SEO services that help improve visibility, traffic, and leads. We work with small businesses across the Eden Karoo region to create practical, high-performing websites designed for long-term growth.</p>
-    <a class="btn btn-primary" href="/contact_us/" data-reveal>Get a Quote</a>
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <div class="eyebrow-bar" data-reveal></div>
+      <h1 data-reveal>SEO &amp; Website Development in Oudtshoorn That Drives Real Growth</h1>
+      <p class="lead" data-reveal>J92 Labs builds fast, reliable websites for businesses in Oudtshoorn and provides SEO services that help improve visibility, traffic, and leads. We work with small businesses across the Eden Karoo region to create practical, high-performing websites designed for long-term growth.</p>
+      <a class="btn btn-primary" href="/contact_us/" data-reveal>Get a Quote</a>
+    </div>
+    <div class="hero-visual" data-reveal aria-hidden="true">
+      <canvas class="hero-blob-canvas"></canvas>
+    </div>
   </div>
   <div class="scroll-indicator" aria-hidden="true">
     <span>Scroll to Explore</span>

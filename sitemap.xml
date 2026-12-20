@@ -13,15 +13,15 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://j92labs.co.za/gpt-agents/</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://j92labs.co.za/blogs/</loc>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://j92labs.co.za/contact_us/</loc>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://j92labs.co.za/privacy-policy/</loc>
+    <priority>0.3</priority>
   </url>
 </urlset>

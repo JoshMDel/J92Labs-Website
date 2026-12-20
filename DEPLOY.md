@@ -40,9 +40,9 @@ J92Labs/
 ├── index.php
 ├── about-us/index.php
 ├── services/index.php
-├── gpt-agents/index.php
 ├── blogs/index.php
 ├── contact_us/index.php
+├── privacy-policy/index.php
 ├── partials/
 ├── assets/
 ├── robots.txt
@@ -79,14 +79,19 @@ Visit `https://j92labs.co.za` fresh (hard-refresh or incognito — your browser,
 caching layer in front of the site, may still be holding old WordPress pages) and check:
 
 - [ ] Homepage loads: hero, services, "How We Work", portfolio, about, client logos, footer
-- [ ] Nav works on all 6 pages, including the mobile hamburger menu, with the current page underlined
+- [ ] Nav works on all 5 pages, including the mobile hamburger menu, with the current page underlined
 - [ ] `/about-us/` shows the full About page (story, stats, values)
 - [ ] `/services/` shows the pricing page (packages, add-ons, and the FAQ accordion expands/collapses)
-- [ ] `/gpt-agents/` and `/blogs/` load correctly
-- [ ] `/contact_us/` shows the phone / email / WhatsApp info card next to the image, and each
-      link works (`tel:`, `mailto:`, `wa.me`)
+- [ ] `/blogs/` loads correctly
+- [ ] `/contact_us/` shows the enquiry form next to the phone / email / WhatsApp info card,
+      submitting the form opens your email app addressed to info@j92labs.co.za with your
+      message filled in, and each info-card link works (`tel:`, `mailto:`, `wa.me`)
 - [ ] `https://j92labs.co.za/robots.txt` loads
-- [ ] `https://j92labs.co.za/sitemap.xml` loads and lists all 6 pages
+- [ ] `https://j92labs.co.za/sitemap.xml` loads and lists all 6 pages (Privacy Policy included)
+- [ ] `/privacy-policy/` loads (linked from the footer, not the main nav)
+- [ ] The cookie banner appears at the bottom on first visit; "Accept" and "Decline"
+      both dismiss it and the choice is remembered on reload (clear site data / use a
+      private window to see it again)
 - [ ] The browser tab icon shows the J92 Labs logo
 - [ ] `/wp-admin/` and `/wp-login.php` no longer resolve — confirms WordPress is fully gone (expected and fine)
 - [ ] The padlock/HTTPS still shows secure — should carry over automatically since SSL was
@@ -113,8 +118,8 @@ new ownership verification needed. Just:
   site links to them (all images were re-hosted under `/assets/images/`), but if any of those
   exact image URLs were shared externally (social posts, etc.), those specific links will break.
   Not fixable without keeping WordPress running, and not worth doing just for that.
-- The contact **form** was intentionally removed (phone/email/WhatsApp are shown instead) — if
-  you ever want it back, the previous implementation is documented as recoverable from git
-  history in the project [README](README.md).
+- The contact **form** is client-side only (no server mail handling) — see the
+  project [README](README.md#contact) for how it works and how to add a real backend
+  mailer later if you want submissions to land without opening the visitor's email app.
 - Nothing here needs a database. If, a few months in, you're confident you'll never touch
   WordPress again, the old database from Step 0 can be dropped from MySQL — no rush on that.
