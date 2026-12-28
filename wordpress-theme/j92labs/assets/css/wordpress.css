@@ -1,0 +1,37 @@
+/* Styles for what WordPress adds: posts, pagination, the admin bar and 404. */
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -60px;
+  z-index: 1001;
+  padding: 12px 20px;
+  background: var(--blue);
+  color: var(--white);
+}
+.skip-link:focus { top: 16px; }
+
+.admin-bar .site-header { top: 32px; }
+@media (max-width: 782px) { .admin-bar .site-header { top: 46px; } }
+@media (max-width: 600px) { .admin-bar .site-header { top: 0; } }
+
+.post-card h2 { color: var(--white); font-size: 20px; }
+.post-card h2 a:hover,
+.post-card .read-more { color: var(--blue-light); }
+.post-meta { font-size: 14px; }
+.card a.text-link { color: var(--blue); }
+
+.legal-content img { height: auto; border-radius: var(--radius); }
+.legal-content ol { padding-left: 22px; margin: 0 0 16px; }
+.legal-content blockquote { margin: 0 0 16px; border-left: 3px solid var(--blue); padding-left: 24px; }
+.legal-content .btn { text-decoration: none; }
+
+.pagination { margin-top: 48px; }
+.pagination .nav-links { display: flex; gap: 16px; }
+.pagination a:hover,
+.pagination .current { color: var(--blue-light); }
+
+/* Four-column card rows (About page) stack on small screens. Without this the
+   cards run off the side of a phone. */
+@media (max-width: 900px) { .content-grid.cols-4 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .content-grid.cols-4 { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .section-title-center h2 { white-space: normal; text-align: center; } }
