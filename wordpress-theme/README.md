@@ -16,6 +16,7 @@ Reactivate the previous theme under **Appearance > Themes** to restore the earli
 | Path | What it holds |
 | --- | --- |
 | `content/*.html` | Page content used once, when the draft pages are created. After that, edit pages in WordPress. |
+| `posts/` (beside the theme folder) | A record of published blog posts |
 | `inc/pages.php` | Page addresses, titles and descriptions used at creation |
 | `inc/seo.php` | Titles, canonicals, social tags, schema, robots and sitemap rules. Switches off when Yoast, Rank Math, AIOSEO, SEOPress or The SEO Framework is active. |
 | `inc/setup-screen.php` | Create drafts, go live and undo |

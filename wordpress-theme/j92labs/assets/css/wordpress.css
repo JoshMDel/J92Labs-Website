@@ -35,3 +35,7 @@
 @media (max-width: 900px) { .content-grid.cols-4 { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .content-grid.cols-4 { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .section-title-center h2 { white-space: normal; text-align: center; } }
+
+/* Posts: keep the button text white and give subheadings room. */
+.legal-content a.btn-primary { color: var(--white); text-decoration: none; }
+.legal-content h2.wp-block-heading { margin-top: 44px; }
