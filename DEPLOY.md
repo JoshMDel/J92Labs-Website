@@ -1,5 +1,7 @@
 # Going Live On Truehost (replacing the current WordPress site)
 
+> **Out of date.** j92labs.co.za now runs on WordPress. Following this guide would remove the WordPress site. See [wordpress-theme/README.md](wordpress-theme/README.md) instead.
+
 This deploys **j92labs.co.za itself** — not a second site alongside it. Right now
 `public_html` on your Truehost account holds the live WordPress installation; this guide
 replaces what's in there with this rebuilt site.

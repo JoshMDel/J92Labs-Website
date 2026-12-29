@@ -4,6 +4,8 @@ Rebuild of [j92labs.co.za](https://j92labs.co.za) off WordPress, in plain PHP/HT
 Layout, copy, and section order match the live WordPress site as of Aug 2026 — this
 is the same site, just hand-coded instead of Elementor.
 
+> **The live site now runs on WordPress**, using the theme in [wordpress-theme/](wordpress-theme/README.md). Don't upload the PHP files below to the server: a folder such as `blogs/` there takes priority over the WordPress page at the same address.
+
 ## Stack
 
 - Plain HTML/CSS/JS, pages are `.php` only so the header/nav/footer can be shared
